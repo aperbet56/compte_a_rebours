@@ -36,6 +36,17 @@ Lien vers le projet : https://aperbet56.github.io/compte_a_rebours/
 - Desktop first
 - Cursor effect js
 
+## 📂 Structure du projet
+
+```text
+compte-a-rebours/
+│
+├── index.html      # Page principale
+├── style.css       # Feuille de style
+├── script.js       # Logique du compte à rebours
+└── README.md       # Documentation du projet
+```
+
 ## 📄 Licence
 
 Ce projet est sous licence **MIT**. Vous êtes libre de l'utiliser, de le copier, de le modifier et de le distribuer, même à des fins commerciales, sous réserve de conserver la mention de droit d'auteur d'origine.
