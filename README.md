@@ -31,6 +31,8 @@ Lien vers le projet : https://aperbet56.github.io/compte_a_rebours/
 - Commentaires CSS
 - JavaScript
 - Code JavaScript commenté
+- Manipulation du DOM
+- addEventListener()
 - Desktop first
 - Cursor effect js
 
