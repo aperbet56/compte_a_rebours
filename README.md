@@ -29,3 +29,5 @@ Lien vers le projet : https://aperbet56.github.io/compte_a_rebours/
 - Présence de commentaires dans le fichier script.js
 - Desktop first
 - Cursor effect js
+
+## 📄 Licence
