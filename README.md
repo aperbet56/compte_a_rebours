@@ -2,7 +2,7 @@
 
 ![Design preview for the project](./img/preview.png)
 
-## Le challenge
+## 🚀 Le challenge
 
 Mon challenge était de construire un compte à rebours jusqu'à Noël. Pour se faire :
 
@@ -12,11 +12,11 @@ Mon challenge était de construire un compte à rebours jusqu'à Noël. Pour se 
 
 - Mon compte à rebours se met à jour toutes les secondes (dégrémentation des valeurs du compte à rebours de manière progressive).
 
-## Démonstration
+## 📸 Démonstration
 
 Lien vers le projet : https://aperbet56.github.io/compte_a_rebours/
 
-## Projet développé avec
+## 🛠️ Projet développé avec
 
 - Utilisation des balises sémantiques HTML5
 - CSS3
