@@ -4,13 +4,17 @@
 
 ## 🚀 Le challenge
 
-Mon challenge était de construire un compte à rebours jusqu'à Noël. Pour se faire :
+Un projet simple, élégant et interactif affichant le temps restant (jours, heures, minutes et secondes) avant le **25 décembre**, développé uniquement avec **HTML5**, **CSS3** et **JavaScript** (Vanilla JS).
 
-- J'ai d'abord récupéré la date actuelle et ensuite fixé la date de fin du compte à rebours à Noël (25/12/27).
+## ✨ Fonctionnalités
 
-- Ainsi, mon comte à rebours va afficher le temps qu'il reste pour arriver à Noël en jours, heures, minutes et secondes.
+- **Calcul automatique** : Détecte automatiquement l'année en cours et bascule sur l'année suivante une fois le 25 décembre passé.
 
-- Mon compte à rebours se met à jour toutes les secondes (dégrémentation des valeurs du compte à rebours de manière progressive).
+- **Mise à jour en temps réel** : Actualisation fluide chaque seconde sans rechargement de la page.
+
+- **Design Responsive** : S'adapte aussi bien aux écrans d'ordinateur qu'aux smartphones.
+
+- **Zéro dépendance** : Aucun framework ou bibliothèque externe requis.
 
 ## 📸 Démonstration
 
@@ -26,7 +30,7 @@ Lien vers le projet : https://aperbet56.github.io/compte_a_rebours/
 - Commentaires HTML
 - Commentaires CSS
 - JavaScript
-- Présence de commentaires dans le fichier script.js
+- Code JavaScript commenté
 - Desktop first
 - Cursor effect js
 
