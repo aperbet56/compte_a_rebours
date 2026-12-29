@@ -31,3 +31,7 @@ Lien vers le projet : https://aperbet56.github.io/compte_a_rebours/
 - Cursor effect js
 
 ## 📄 Licence
+
+Ce projet est sous licence **MIT**. Vous êtes libre de l'utiliser, de le copier, de le modifier et de le distribuer, même à des fins commerciales, sous réserve de conserver la mention de droit d'auteur d'origine.
+
+Voir le fichier [LICENSE](LICENSE) pour plus de détails.
